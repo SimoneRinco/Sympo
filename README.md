@@ -1,0 +1,2 @@
+# Sympo
+Poker analysis tool
